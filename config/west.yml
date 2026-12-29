@@ -13,6 +13,6 @@ manifest:
       import: app/west.yml
     - name: zmk-dongle-screen
       remote: ddevlog
-      revision: 53a20d75060b40e4d16a3921745a7b3139a384ce
+      revision: 1b6af78d173e2490ce7f66f29173125ed4e94f89
   self:
     path: config
