@@ -24,9 +24,9 @@
 #if CONFIG_SHIELD_DONGLE_SCREEN
 &st7789 {
     width = <240>;
-    height = <280>;
+    height = <240>;
     x-offset = <0>;
-    y-offset = <20>;
+    y-offset = <0>;
 };
 #endif
 
