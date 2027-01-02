@@ -2,17 +2,15 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
-    # собственный форк janpfischer/zmk-dongle-screen:
-    # тёмная тема с голубым акцентом, толстые полоски батарей
-    - name: ddevlog
-      url-base: https://github.com/ddevlog
+    - name: janpfischer
+      url-base: https://github.com/janpfischer
   projects:
     - name: zmk
       remote: zmkfirmware
       revision: v0.3.0 # or main if newer than 0.3.0
       import: app/west.yml
     - name: zmk-dongle-screen
-      remote: ddevlog
-      revision: b0f93ca
+      remote: janpfischer
+      revision: main
   self:
     path: config
